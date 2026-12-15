@@ -71,7 +71,7 @@ Assisted-by: LLM
  
  #define RTL8261C_CE_FW_NAME	"rtl_nic/rtl8261c.bin"
  MODULE_FIRMWARE(RTL8261C_CE_FW_NAME);
-@@ -365,6 +369,11 @@ struct rtl821x_priv {
+@@ -365,6 +369,11 @@
  struct rtl8261x_priv {
  	const char *fw_name;
  	bool fw_loaded;
@@ -82,8 +82,8 @@ Assisted-by: LLM
 +	u8 led_active_low;
  };
  
- struct rtl822x_priv {
-@@ -2570,6 +2579,215 @@ static int rtl822xb_led_brightness_set(s
+ static int rtl821x_read_page(struct phy_device *phydev)
+@@ -2554,6 +2563,215 @@
  					  RTL822X_VND2_LED_POLAR(index));
  }
  
@@ -299,7 +299,7 @@ Assisted-by: LLM
  static int rtl822xb_led_hw_is_supported(struct phy_device *phydev, u8 index,
  					unsigned long rules)
  {
-@@ -3642,6 +3860,11 @@ static struct phy_driver realtek_drvs[]
+@@ -3626,6 +3844,11 @@
  		.soft_reset		= genphy_c45_pma_soft_reset,
  		.suspend		= genphy_c45_pma_suspend,
  		.resume			= genphy_c45_pma_resume,
@@ -311,7 +311,7 @@ Assisted-by: LLM
  	}, {
  		PHY_ID_MATCH_EXACT(RTL_8261CE_CG),
  		.name			= "Realtek RTL8261CE 10Gbps PHY",
-@@ -3655,6 +3878,11 @@ static struct phy_driver realtek_drvs[]
+@@ -3639,6 +3862,11 @@
  		.soft_reset		= genphy_c45_pma_soft_reset,
  		.suspend		= genphy_c45_pma_suspend,
  		.resume			= genphy_c45_pma_resume,

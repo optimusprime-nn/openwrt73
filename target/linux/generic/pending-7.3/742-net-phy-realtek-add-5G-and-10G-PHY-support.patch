@@ -60,7 +60,7 @@ Signed-off-by: Balázs Triszka <info@balika011.hu>
  
  #define RTL8261C_CE_MODEL		0x00
  #define RTL8261D_MODEL			0x81
-@@ -351,6 +354,26 @@ struct rtl8261x_fw_entry {
+@@ -351,6 +354,26 @@
  /* RTL8211E and RTL8211F support up to three LEDs */
  #define RTL8211x_LED_COUNT			3
  
@@ -87,7 +87,7 @@ Signed-off-by: Balázs Triszka <info@balika011.hu>
  MODULE_DESCRIPTION("Realtek PHY driver");
  MODULE_AUTHOR("Johnson Leung");
  MODULE_LICENSE("GPL");
-@@ -3295,6 +3318,125 @@ static int rtl8251b_c45_probe(struct phy
+@@ -3279,6 +3302,125 @@
  	return 0;
  }
  
@@ -213,7 +213,7 @@ Signed-off-by: Balázs Triszka <info@balika011.hu>
  static int rtlgen_resume(struct phy_device *phydev)
  {
  	int ret = genphy_resume(phydev);
-@@ -3516,6 +3658,485 @@ static int rtlgen_sfp_config_aneg(struct
+@@ -3500,6 +3642,485 @@
  	return 0;
  }
  
@@ -699,7 +699,7 @@ Signed-off-by: Balázs Triszka <info@balika011.hu>
  static struct phy_driver realtek_drvs[] = {
  	{
  		PHY_ID_MATCH_EXACT(0x00008201),
-@@ -3883,6 +4504,108 @@ static struct phy_driver realtek_drvs[]
+@@ -3867,6 +4488,108 @@
  		.led_hw_control_get	= rtl8261x_led_hw_control_get,
  		.led_hw_control_set	= rtl8261x_led_hw_control_set,
  		.led_polarity_set	= rtl8261x_led_polarity_set,

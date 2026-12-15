@@ -87,7 +87,7 @@ Signed-off-by: Simon Polack <spolack+git@mailbox.org>
  #define RTL8261X_INT_MASK_DEFAULT	(RTL8261X_INT_AUTONEG_DONE | \
  					 RTL8261X_INT_LINK_CHG | \
  					 RTL8261X_INT_AUTONEG_ERROR | \
-@@ -705,18 +720,147 @@ static int rtl8261x_config_aneg(struct p
+@@ -701,18 +716,147 @@
  	return 0;
  }
  
@@ -238,7 +238,7 @@ Signed-off-by: Simon Polack <spolack+git@mailbox.org>
  }
  
  static int rtl821x_probe(struct phy_device *phydev)
-@@ -2157,30 +2301,6 @@ static int rtl822xb_config_init(struct p
+@@ -2141,30 +2285,6 @@
  	return rtl822x_set_serdes_option_mode(phydev, false);
  }
  
