@@ -298,7 +298,15 @@ Subject: [PATCH 32/32] WIP: add BPi-R4
  &i2c0 {
  	pinctrl-names = "default";
  	pinctrl-0 = <&i2c0_pins>;
-@@ -353,6 +496,14 @@
+@@ -296,6 +439,7 @@
+ 				regulator-min-microvolt = <600000>;
+ 				regulator-max-microvolt = <1400000>;
+ 				regulator-boot-on;
++				regulator-always-on;
+ 			};
+ 			buck4 {
+ 				regulator-name = "rt5190a-buck4";
+@@ -353,6 +497,14 @@
  			#size-cells = <0>;
  			reg = <1>;
  		};
@@ -313,7 +321,7 @@ Subject: [PATCH 32/32] WIP: add BPi-R4
  	};
  };
  
-@@ -499,6 +650,32 @@
+@@ -499,6 +651,32 @@
  			reg = <0x0 0x200000>;
  			read-only;
  		};
