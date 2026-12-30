@@ -24,7 +24,7 @@ Signed-off-by: Julius Bairaktaris <julius@bairaktaris.de>
 ---
 --- a/drivers/net/pcs/pcs-mtk-lynxi.c
 +++ b/drivers/net/pcs/pcs-mtk-lynxi.c
-@@ -526,6 +526,21 @@ void mtk_pcs_lynxi_destroy(struct phylin
+@@ -529,6 +529,21 @@
  EXPORT_SYMBOL(mtk_pcs_lynxi_destroy);
  
  #ifdef CONFIG_FWNODE_PCS
@@ -46,7 +46,7 @@ Signed-off-by: Julius Bairaktaris <julius@bairaktaris.de>
  static int mtk_pcs_lynxi_probe(struct platform_device *pdev)
  {
  	struct fwnode_pcs_provider *provider;
-@@ -534,6 +549,7 @@ static int mtk_pcs_lynxi_probe(struct pl
+@@ -537,6 +552,7 @@
  	struct mtk_pcs_lynxi *mpcs;
  	struct phylink_pcs *pcs;
  	struct regmap *regmap;
@@ -54,7 +54,7 @@ Signed-off-by: Julius Bairaktaris <julius@bairaktaris.de>
  
  	mpcs = devm_kzalloc(dev, sizeof(*mpcs), GFP_KERNEL);
  	if (!mpcs)
-@@ -548,7 +564,18 @@ static int mtk_pcs_lynxi_probe(struct pl
+@@ -551,7 +567,18 @@
  	if (IS_ERR(mpcs->rstc))
  		return PTR_ERR(mpcs->rstc);
  
@@ -74,7 +74,7 @@ Signed-off-by: Julius Bairaktaris <julius@bairaktaris.de>
  	mpcs->sgmii_sel = devm_clk_get_enabled(dev, "sgmii_sel");
  	if (IS_ERR(mpcs->sgmii_sel))
  		return PTR_ERR(mpcs->sgmii_sel);
-@@ -571,6 +598,10 @@ static int mtk_pcs_lynxi_probe(struct pl
+@@ -574,6 +601,10 @@
  	if (IS_ERR(pcs))
  		return PTR_ERR(pcs);
  

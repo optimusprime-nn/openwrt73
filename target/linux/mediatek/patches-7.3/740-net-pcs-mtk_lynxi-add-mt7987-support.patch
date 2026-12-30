@@ -10,7 +10,7 @@ Signed-off-by: Bo-Cun Chen <bc-bocun.chen@mediatek.com>
 
 --- a/drivers/net/pcs/pcs-mtk-lynxi.c
 +++ b/drivers/net/pcs/pcs-mtk-lynxi.c
-@@ -560,9 +560,12 @@
+@@ -563,9 +563,12 @@
  	if (IS_ERR(regmap))
  		return PTR_ERR(regmap);
  
@@ -26,7 +26,7 @@ Signed-off-by: Bo-Cun Chen <bc-bocun.chen@mediatek.com>
  
  	ret = devm_add_action_or_reset(dev, mtk_pcs_lynxi_reset_put, mpcs->rstc);
  	if (ret)
-@@ -615,6 +618,7 @@
+@@ -618,6 +621,7 @@
  }
  
  static const struct of_device_id mtk_pcs_lynxi_of_match[] = {
