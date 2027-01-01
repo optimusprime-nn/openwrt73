@@ -102,7 +102,7 @@ define KernelPackage/eeprom-at24
   TITLE:=EEPROM AT24 support
   KCONFIG:=CONFIG_EEPROM_AT24
   DEPENDS:=+kmod-i2c-core +kmod-regmap-i2c
-  FILES:=$(LINUX_DIR)/drivers/misc/eeprom/at24.ko
+  FILES:=$(LINUX_DIR)/drivers/nvmem/at24.ko
   AUTOLOAD:=$(call AutoProbe,at24)
 endef
 
